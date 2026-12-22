@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.familytreesapp/family-tree",
+  "title": "Family Trees: Genealogy Research",
+  "description": "Research your family tree: read it, find gaps, propose sourced people, facts and records.",
+  "websiteUrl": "https://familytreesapp.com/ai-genealogy/",
+  "repository": { "url": "https://github.com/williamhsu/familytrees-mcp", "source": "github" },
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://familytreesapp.com/mcp" }]
+}

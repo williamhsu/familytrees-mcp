@@ -2,6 +2,8 @@
 
 # Family Trees MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-williamhsu-familytrees-mcp-e36436e3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-williamhsu-familytrees-mcp-e36436e3)
+
 Research your family history with the AI you already use. This is the hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [Family Trees](https://familytreesapp.com), a family tree and photo album for the web, iPhone and iPad.
 
 Your assistant reads your tree, looks for the ancestors and records that are missing, and sends back what it finds with a source for each one. **Nothing enters your tree until you accept it.** Finds wait on a review screen, where you add or turn down each one.

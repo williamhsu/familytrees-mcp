@@ -1,0 +1,26 @@
+{
+  "name": "familytreesapp",
+  "owner": {
+    "name": "C6 Labs LLC",
+    "email": "support@familytreesapp.com"
+  },
+  "metadata": {
+    "description": "Family Trees for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "family-trees",
+      "source": "./",
+      "description": "Research your family tree with your AI: read it, find missing ancestors, and suggest sourced people, facts and records that you approve.",
+      "category": "productivity",
+      "keywords": [
+        "genealogy",
+        "family-tree",
+        "family-history",
+        "ancestry",
+        "gedcom",
+        "mcp"
+      ]
+    }
+  ]
+}

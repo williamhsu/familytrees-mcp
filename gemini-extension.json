@@ -1,0 +1,11 @@
+{
+  "name": "family-trees",
+  "version": "1.1.0",
+  "description": "Research your family tree with your AI: read it, find missing ancestors, and suggest sourced people, facts and records that you approve.",
+  "mcpServers": {
+    "family-trees": {
+      "url": "https://familytreesapp.com/mcp",
+      "type": "http"
+    }
+  }
+}

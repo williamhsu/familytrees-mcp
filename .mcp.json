@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "family-trees": {
+      "type": "http",
+      "url": "https://familytreesapp.com/mcp"
+    }
+  }
+}

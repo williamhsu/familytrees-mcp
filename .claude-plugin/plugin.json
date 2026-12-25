@@ -1,0 +1,21 @@
+{
+  "name": "family-trees",
+  "version": "1.1.0",
+  "description": "Research your family tree with your AI: read it, find missing ancestors, and suggest sourced people, facts and records that you approve.",
+  "author": {
+    "name": "C6 Labs LLC",
+    "email": "support@familytreesapp.com",
+    "url": "https://familytreesapp.com"
+  },
+  "homepage": "https://familytreesapp.com/ai-genealogy/",
+  "repository": "https://github.com/williamhsu/familytrees-mcp",
+  "license": "MIT",
+  "keywords": [
+    "genealogy",
+    "family-tree",
+    "family-history",
+    "ancestry",
+    "gedcom",
+    "mcp"
+  ]
+}
